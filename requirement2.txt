@@ -1,0 +1,20 @@
+
+Python’da virtual environment (venv) yaratish -- ['python -m venv venv']
+
+Virtual environmentni yoqish (activate) -- ['venv\Scripts\activate']
+
+Virtual environmentni o‘chirish (deactivate) -- ['deactivate']
+
+django o'rnatish: -- ['pip install django']
+
+venv yaratish → django o‘rnatish → loyiha ochish → runserver ishlatish
+
+
+Package             Version
+------------------- -------
+asgiref             3.11.1
+Django              6.0.6
+djangorestframework 3.17.1
+pip                 26.1.1
+sqlparse            0.5.5
+tzdata              2026.2
