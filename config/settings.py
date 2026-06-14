@@ -47,6 +47,7 @@ INSTALLED_APPS = [
 
     # 3 rd
     'rest_framework',
+    'rest_framework.authtoken',
 
 ]
 

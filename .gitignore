@@ -1,0 +1,66 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Static files
+staticfiles/
+
+# Media files
+
+
+# Test / coverage
+.coverage
+.pytest_cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Migrations (ixtiyoriy)
+# */migrations/*
+# !*/migrations/__init__.py
+
+# PyCharm
+*.iml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MyPy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+#.idea/
+#venv/
+#__pycache__/
+*.pyc
+#db.sqlite3
