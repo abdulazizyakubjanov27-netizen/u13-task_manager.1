@@ -5,6 +5,12 @@ from rest_framework.authtoken.models import Token
 from rest_framework.decorators import action
 from rest_framework.mixins import CreateModelMixin
 from rest_framework.response import Response
+from django.contrib.auth import get_user_model
+
+User = get_user_model()
+
+def view(request):
+    users = User.objects.all()
 
 from accounts.models import User
 from accounts.serializers import LoginSerializer, UserSerializer, UserCreateSerializer

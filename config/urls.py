@@ -22,3 +22,4 @@ urlpatterns = [
     path('task/',include('tasks.urls')),
     path('account/', include('accounts.urls')),
 ]
+

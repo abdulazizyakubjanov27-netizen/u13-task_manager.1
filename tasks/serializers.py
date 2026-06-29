@@ -1,7 +1,7 @@
-from django.core.mail import send_mail
+# from django.core.mail import send_mail
 from rest_framework import serializers
 
-from accounts.models import User
+# from accounts.models import User
 from accounts.serializers import UserSerializer
 from tasks.models import Project, Task
 
@@ -64,5 +64,5 @@ class TaskListSerializer(serializers.ModelSerializer):
 class TaskCreateAndUpdateSerializer(serializers.ModelSerializer):
     class Meta:
         model = Task
-        fields = ('id', 'name', 'description', "to_user", "project","status")
+        fields = ('id', 'name', 'description', "to_user", "project", "status")
         extra_kwargs = {'id': {'read_only': True}}
